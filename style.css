@@ -1,0 +1,237 @@
+.seo-body {
+  margin: 0;
+  background: #f5f7fb;
+}
+
+.seo-page {
+  color: #10223d;
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+.seo-page *,
+.seo-page *::before,
+.seo-page *::after {
+  box-sizing: border-box;
+}
+
+.seo-page a {
+  color: #1f5eff;
+  text-decoration: none;
+}
+
+.seo-page a:hover,
+.seo-page a:focus-visible {
+  text-decoration: underline;
+}
+
+.seo-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid rgba(16, 34, 61, 0.08);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+}
+
+.seo-container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.seo-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.seo-brand {
+  color: #10223d;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.seo-nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.25rem;
+}
+
+.seo-nav-links a {
+  color: #44556f;
+  font-weight: 500;
+}
+
+.seo-nav-links a[aria-current="page"] {
+  color: #10223d;
+}
+
+.seo-hero {
+  padding: 5.5rem 0 4rem;
+  background:
+    radial-gradient(circle at top left, rgba(31, 94, 255, 0.1), transparent 38%),
+    linear-gradient(180deg, #ffffff 0%, #f5f7fb 100%);
+}
+
+.seo-hero-inner {
+  padding-bottom: 2.5rem;
+}
+
+.seo-eyebrow {
+  margin: 0 0 0.75rem;
+  color: #1f5eff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.seo-hero h1 {
+  margin: 0;
+  max-width: 14ch;
+  color: #0d1c33;
+  font-size: clamp(2.3rem, 6vw, 4.4rem);
+  line-height: 1.08;
+}
+
+.seo-lead {
+  max-width: 780px;
+  margin: 1.25rem 0 0;
+  color: #4b5d78;
+  font-size: 1.05rem;
+}
+
+.seo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.seo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.seo-button-primary {
+  background: #1f5eff;
+  color: #ffffff;
+}
+
+.seo-button-primary:hover,
+.seo-button-primary:focus-visible {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.seo-button-secondary {
+  border: 1px solid rgba(16, 34, 61, 0.12);
+  background: #ffffff;
+  color: #10223d;
+}
+
+.seo-button-secondary:hover,
+.seo-button-secondary:focus-visible {
+  text-decoration: none;
+}
+
+.seo-section {
+  padding: 2.25rem 0 4.5rem;
+}
+
+.seo-section-topless {
+  padding-top: 0;
+}
+
+.seo-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.seo-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.seo-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.seo-card {
+  padding: 1.5rem;
+  border: 1px solid rgba(16, 34, 61, 0.08);
+  border-radius: 1.25rem;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(16, 34, 61, 0.05);
+}
+
+.seo-card h2,
+.seo-copy h2 {
+  margin: 0 0 0.85rem;
+  color: #0d1c33;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.seo-card p,
+.seo-copy p {
+  margin: 0 0 1rem;
+  color: #4b5d78;
+}
+
+.seo-copy p:last-child,
+.seo-card p:last-child {
+  margin-bottom: 0;
+}
+
+.seo-flow {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.seo-footer {
+  padding: 2rem 0 2.5rem;
+  border-top: 1px solid rgba(16, 34, 61, 0.08);
+  background: #ffffff;
+}
+
+.seo-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.seo-footer p {
+  margin: 0;
+  color: #5f6f86;
+}
+
+.seo-fallback {
+  background: #f5f7fb;
+}
+
+@media (max-width: 900px) {
+  .seo-grid-2,
+  .seo-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .seo-nav {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .seo-hero {
+    padding-top: 4rem;
+  }
+}
